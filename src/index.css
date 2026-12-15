@@ -1,0 +1,101 @@
+@import 'lenis/dist/lenis.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background: #0b0b0b;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background: #0b0b0b;
+    color: #f6f6f4;
+  }
+
+  :focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+    border-radius: 2px;
+  }
+
+  /* Hide the native cursor only when the custom cursor is actually running. */
+  html.has-custom-cursor,
+  html.has-custom-cursor a,
+  html.has-custom-cursor button,
+  html.has-custom-cursor [data-cursor] {
+    cursor: none;
+  }
+
+  img {
+    -webkit-user-drag: none;
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-[1480px] px-5 md:px-10;
+  }
+
+  .label {
+    @apply font-mono text-[11px] uppercase tracking-[0.18em] md:text-xs;
+  }
+
+  .display {
+    @apply font-sans font-extrabold uppercase leading-[0.86] tracking-[-0.045em];
+  }
+
+  /* Outlined type. The fill matches the flat section background (--fill) and is
+     painted over a doubled stroke (--stroke), so only the outer half of the
+     stroke shows and the variable font's overlapping contours stay hidden. */
+  .outline-text {
+    color: var(--fill, #f6f6f4);
+    -webkit-text-stroke: 3px var(--stroke, #0b0b0b);
+    paint-order: stroke fill;
+  }
+}
+
+@layer utilities {
+  .pause-on-hover:hover {
+    animation-play-state: paused;
+  }
+}
+
+/* Skip link */
+.skip-link {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 100;
+  transform: translateY(-200%);
+  background: #f6f6f4;
+  color: #0b0b0b;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+  .marquee-track {
+    animation: none !important;
+    transform: none !important;
+  }
+}

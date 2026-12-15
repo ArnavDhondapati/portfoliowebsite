@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100"><rect width="1600" height="1100" fill="#151515"/>
+  <rect x="170" y="140" width="1260" height="820" rx="14" fill="#1d1d1d" stroke="#fff" stroke-opacity=".22" stroke-width="2"/>
+  <rect x="170" y="140" width="1260" height="62" rx="14" fill="#262626"/>
+  <circle cx="212" cy="171" r="8" fill="#fff" fill-opacity=".35"/><circle cx="242" cy="171" r="8" fill="#fff" fill-opacity=".25"/><circle cx="272" cy="171" r="8" fill="#fff" fill-opacity=".15"/>
+  <rect x="230" y="270" width="620" height="92" fill="#fff"/><rect x="230" y="392" width="460" height="92" fill="#fff" fill-opacity=".55"/>
+  <rect x="230" y="530" width="420" height="16" fill="#fff" fill-opacity=".25"/><rect x="230" y="562" width="360" height="16" fill="#fff" fill-opacity=".25"/>
+  <rect x="230" y="620" width="190" height="56" rx="28" fill="none" stroke="#fff" stroke-width="2"/>
+  <rect x="930" y="270" width="440" height="500" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".3"/>
+  <line x1="930" y1="270" x2="1370" y2="770" stroke="#fff" stroke-opacity=".25"/><line x1="1370" y1="270" x2="930" y2="770" stroke="#fff" stroke-opacity=".25"/>
+  <rect x="230" y="760" width="190" height="130" fill="#fff" fill-opacity=".12"/><rect x="450" y="760" width="190" height="130" fill="#fff" fill-opacity=".12"/><rect x="670" y="760" width="190" height="130" fill="#fff" fill-opacity=".12"/></svg>
